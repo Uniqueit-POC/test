@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accessibility Demo</title>
+</head>
+<body>
+
+<h1>Accessibility Attributes Demo</h1>
+
+<!-- Image with alt -->
+<img src="logo.png" alt="Company Logo" width="150">
+
+<br><br>
+
+<!-- Button with aria-label -->
+<button aria-label="Close Menu" onclick="alert('Menu closed')">
+    <span>&times;</span>
+</button>
+
+<br><br>
+
+<!-- Navigation with role -->
+<nav role="navigation">
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<br><br>
+
+<!-- Alert message with role -->
+<div role="alert" style="color:red; font-weight:bold;">
+    This is an important alert message!
+</div>
+
+</body>
+</html>

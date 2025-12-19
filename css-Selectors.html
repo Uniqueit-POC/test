@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Selectors Demo</title>
+<style>
+/* 1. Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Type Selector */
+h1 {
+    color: #152231;
+    text-align: center;
+}
+
+/* 3. Class Selector */
+.box {
+    border: 2px solid #152231;
+    padding: 10px;
+    margin: 10px;
+}
+
+/* 4. ID Selector */
+#special {
+    background-color: #e0e0e0;
+}
+
+/* 5. Grouping Selector */
+p, span {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+/* 6. Descendant Selector */
+div p {
+    color: #444;
+}
+
+/* 7. Child Selector */
+div > p {
+    font-weight: bold;
+}
+
+/* 8. Adjacent Sibling Selector */
+h2 + p {
+    color: #ff0000;
+}
+
+/* 9. General Sibling Selector */
+h2 ~ p {
+    font-style: italic;
+}
+
+/* 10. Attribute Selector */
+a[target="_blank"] {
+    color: green;
+    text-decoration: underline;
+}
+
+/* 11. Pseudo-classes */
+a:hover {
+    color: red;
+}
+li:first-child {
+    color: blue;
+}
+li:last-child {
+    color: orange;
+}
+li:nth-child(2) {
+    font-weight: bold;
+}
+
+/* 12. Pseudo-elements */
+p::first-letter {
+    font-size: 24px;
+    color: #152231;
+}
+
+/* 13. Combinator Selector */
+div.box > ul li {
+    list-style: square;
+}
+
+/* 14. Negation Selector */
+p:not(.highlight) {
+    color: #555;
+}
+
+/* 15. Multiple Class Selector */
+div.box.highlight {
+    background-color: #f0f8ff;
+}
+</style>
+</head>
+<body>
+
+<h1>CSS Selectors Demo</h1>
+
+<div class="box">
+    <p>This is a paragraph inside a div.</p>
+    <p class="highlight">This paragraph has a class highlight.</p>
+</div>
+
+<div id="special" class="box highlight">
+    <p>This div has ID and multiple classes.</p>
+</div>
+
+<h2>Links Example</h2>
+<p>
+    <a href="https://example.com" target="_blank">Open in new tab</a><br>
+    <a href="https://example.com">Open in same tab</a>
+</p>
+
+<h2>List Example</h2>
+<ul>
+    <li>First Item</li>
+    <li>Second Item</li>
+    <li>Third Item</li>
+</ul>
+
+<p>This paragraph demonstrates <span>type and descendant selectors</span>.</p>
+
+</body>
+</html>

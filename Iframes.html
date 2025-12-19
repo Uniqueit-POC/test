@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Iframe Example</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+    }
+
+    iframe {
+        border: 2px solid #152231;
+        margin: 15px;
+    }
+</style>
+</head>
+
+<body>
+
+<h2>Iframe Examples</h2>
+
+<!-- IFRAME 1: Basic -->
+<iframe
+    src="https://example.com"
+    width="300"
+    height="200"
+    title="Example Website">
+</iframe>
+
+<!-- IFRAME 2: With scrolling & no border -->
+<iframe
+    src="https://www.wikipedia.org"
+    width="300"
+    height="200"
+    scrolling="yes"
+    frameborder="0"
+    title="Wikipedia">
+</iframe>
+
+<!-- IFRAME 3: Using allow & loading -->
+<iframe
+    src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+    width="300"
+    height="200"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media"
+    loading="lazy"
+    title="YouTube Video">
+</iframe>
+
+<iframe
+    width="300"
+    height="200"
+    src="https://www.youtube.com/embed/VIDEO_ID"
+    title="YouTube video"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen>
+</iframe>
+
+
+<!-- IFRAME 4: Sandbox security -->
+<iframe
+    src="https://example.com"
+    width="300"
+    height="200"
+    sandbox="allow-scripts allow-same-origin"
+    referrerpolicy="no-referrer"
+    title="Sandboxed Frame">
+</iframe>
+
+</body>
+</html>

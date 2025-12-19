@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media & Embed Demo</title>
+</head>
+<body>
+<h1>Audio, Video, PDF Embed Demo</h1>
+
+<!-- ===== AUDIO ELEMENT ===== -->
+<h2>Audio Examples</h2>
+
+<!-- Basic Audio -->
+<audio controls>
+    <source src="audio-example.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+</audio>
+
+<br><br>
+
+<!-- Audio with autoplay, loop, muted -->
+<audio controls autoplay loop muted>
+    <source src="audio-example.ogg" type="audio/ogg">
+    Your browser does not support the audio element.
+</audio>
+
+<hr>
+
+<!-- ===== VIDEO ELEMENT ===== -->
+<h2>Video Examples</h2>
+
+<!-- Basic Video -->
+<video width="400" height="250" controls>
+    <source src="video-example.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+</video>
+
+<br><br>
+
+<!-- Video autoplay, loop, muted, poster -->
+<video width="400" height="250" controls autoplay loop muted poster="poster-image.jpg">
+    <source src="video-example.webm" type="video/webm">
+    Your browser does not support the video tag.
+</video>
+
+<hr>
+
+<!-- ===== EMBED PDF ===== -->
+<h2>Embed PDF Using &lt;embed&gt;</h2>
+
+<embed src="sample.pdf" type="application/pdf" width="600" height="400" 
+       title="Sample PDF" 
+       style="border:1px solid #333;" 
+       autostart="false">
+<br><br>
+
+<!-- ===== OBJECT PDF ===== -->
+<h2>Embed PDF Using &lt;object&gt;</h2>
+
+<object data="sample.pdf" type="application/pdf" width="600" height="400" 
+        title="Sample PDF" 
+        style="border:1px solid #333;">
+    <p>Your browser does not support PDFs. <a href="sample.pdf" target="_blank">Download PDF</a></p>
+</object>
+
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Attributes Full Demo</title>
+    <style>
+        button, div {
+            margin: 10px 0;
+            padding: 10px 15px;
+            border: 1px solid #152231;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Data Attributes Full Demo</h1>
+
+<!-- BUTTON with multiple data attributes -->
+<button id="btn1" 
+        data-user-id="101" 
+        data-role="admin" 
+        data-active="true" 
+        data-score="98.5" 
+        data-info="Main admin user" 
+        data-theme="dark">
+    Click Me
+</button>
+
+<!-- DIV with multiple data attributes -->
+<div id="div1"
+     data-item-id="500"
+     data-category="books"
+     data-price="299"
+     data-available="false"
+     data-discount="15%"
+     data-rating="4.5">
+    Product Info
+</div>
+
+<script>
+    // Accessing button data attributes
+    const btn = document.getElementById('btn1');
+    console.log(btn.dataset.userId);   // "101"
+    console.log(btn.dataset.role);     // "admin"
+    console.log(btn.dataset.active);   // "true"
+    console.log(btn.dataset.score);    // "98.5"
+    console.log(btn.dataset.info);     // "Main admin user"
+    console.log(btn.dataset.theme);    // "dark"
+
+    btn.addEventListener('click', () => {
+        alert(`User ${btn.dataset.userId} is a ${btn.dataset.role} with score ${btn.dataset.score}`);
+    });
+
+    // Accessing div data attributes
+    const div = document.getElementById('div1');
+    console.log(div.dataset.itemId);      // "500"
+    console.log(div.dataset.category);    // "books"
+    console.log(div.dataset.price);       // "299"
+    console.log(div.dataset.available);   // "false"
+    console.log(div.dataset.discount);    // "15%"
+    console.log(div.dataset.rating);      // "4.5"
+
+    div.addEventListener('click', () => {
+        alert(`Product ${div.dataset.itemId}: ${div.dataset.category}, Price: ₹${div.dataset.price}, Rating: ${div.dataset.rating}`);
+    });
+</script>
+
+</body>
+</html>

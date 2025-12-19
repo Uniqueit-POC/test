@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Styled Table Example</title>
+
+<style>
+    table {
+        width: 70%;
+        margin: 20px auto;
+        border-collapse: collapse; /* remove double borders */
+        font-family: Arial, sans-serif;
+        text-align: center;
+    }
+
+    caption {
+        font-size: 18px;
+        font-weight: bold;
+        margin-bottom: 10px;
+    }
+
+    th, td {
+        border: 1px solid #333;
+        padding: 10px; /* spacing inside cells */
+    }
+
+    thead th {
+        background-color: #152231;
+        color: white;
+    }
+
+    tbody tr:nth-child(even) {
+        background-color: #f2f2f2; /* striped rows */
+    }
+
+    tbody tr:hover {
+        background-color: #ddd; /* hover highlight */
+    }
+
+    tfoot td {
+        background-color: #152231;
+        color: white;
+        font-weight: bold;
+    }
+</style>
+</head>
+
+<body>
+
+<table>
+    <caption>Product Information</caption>
+
+    <thead>
+        <tr>
+            <th>Feature</th>
+            <th>Details</th>
+            <th>Notes</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>Product Name</td>
+            <td colspan="2">SICOBOND (TYPE 01 – GRAY)</td>
+        </tr>
+        <tr>
+            <td>Pack Size</td>
+            <td>20 Kg</td>
+            <td>Standard Pack</td>
+        </tr>
+        <tr>
+            <td>Application Area</td>
+            <td>Interior Floor</td>
+            <td>Wall & Floor</td>
+        </tr>
+    </tbody>
+
+    <tfoot>
+        <tr>
+            <td colspan="3">Shelf Life: 12 Months</td>
+        </tr>
+    </tfoot>
+</table>
+
+</body>
+</html>

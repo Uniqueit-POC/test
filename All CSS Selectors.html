@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Selectors Examples</title>
+<style>
+/* 7. Child Selector */
+div > p {
+    font-weight: bold;
+    color: #152231;
+}
+
+/* 8. Adjacent Sibling Selector */
+h2 + p {
+    color: #ff0000;
+}
+
+/* 9. General Sibling Selector */
+h2 ~ p {
+    font-style: italic;
+    color: #444;
+}
+
+/* 10. Attribute Selector */
+a[target="_blank"] {
+    color: green;
+    text-decoration: underline;
+}
+
+/* 11. Pseudo-classes */
+a:hover {
+    color: red;
+}
+li:first-child {
+    color: blue;
+}
+li:last-child {
+    color: orange;
+}
+li:nth-child(2) {
+    font-weight: bold;
+}
+
+/* 12. Pseudo-elements */
+p::first-letter {
+    font-size: 24px;
+    color: #152231;
+}
+
+/* 13. Combinator Selector */
+div.box > ul li {
+    list-style: square;
+}
+
+/* 14. Negation Selector */
+p:not(.highlight) {
+    color: #555;
+}
+
+/* 15. Multiple Class Selector */
+div.box.highlight {
+    background-color: #f0f8ff;
+    padding: 10px;
+}
+</style>
+</head>
+<body>
+
+<h1>CSS Selectors Demo</h1>
+
+<!-- Child Selector -->
+<div>
+    <p>Child Selector: This paragraph is a direct child of a div (bold).</p>
+    <span>Not affected by child selector.</span>
+</div>
+
+<hr>
+
+<!-- Adjacent Sibling Selector -->
+<h2>Adjacent Sibling Example</h2>
+<p>This paragraph comes immediately after h2 (red text due to h2 + p).</p>
+<p>This paragraph is not adjacent (italic due to general sibling).</p>
+
+<!-- General Sibling Selector -->
+<h2>General Sibling Example</h2>
+<p>First paragraph after h2 (italic, general sibling).</p>
+<p>Second paragraph after h2 (italic, general sibling).</p>
+
+<hr>
+
+<!-- Attribute Selector -->
+<a href="https://example.com" target="_blank">Link with target="_blank" (green & underline)</a><br>
+<a href="https://example.com">Normal link (default color)</a>
+
+<hr>
+
+<!-- Pseudo-classes and Pseudo-elements -->
+<ul>
+    <li>First item (blue)</li>
+    <li>Second item (bold)</li>
+    <li>Third item (orange)</li>
+</ul>
+
+<p>Pseudo-element example: First letter of this paragraph is larger and colored.</p>
+<p class="highlight">Negation example: This paragraph has 'highlight' class (not affected by p:not(.highlight)).</p>
+<p>Negation example: This paragraph does not have 'highlight' class (color #555).</p>
+
+<hr>
+
+<!-- Combinator Selector -->
+<div class="box">
+    <ul>
+        <li>Item 1 (square)</li>
+        <li>Item 2 (square)</li>
+        <li>Item 3 (square)</li>
+    </ul>
+</div>
+
+<!-- Multiple Class Selector -->
+<div class="box highlight">
+    <p>This div has both 'box' and 'highlight' classes (light blue background).</p>
+</div>
+
+</body>
+</html>
