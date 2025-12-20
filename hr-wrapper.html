@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .hr-text {
+            display: flex;
+            align-items: center;
+            text-transform: uppercase;
+            font-size: 13px;
+            color: #666;
+        }
+
+        .hr-text::before,
+        .hr-text::after {
+            content: "";
+            flex: 1;
+            border-top: 1px solid #ccc;
+        }
+
+        .hr-text span {
+            padding: 0 10px;
+        }
+
+        .hr-textsec {
+    position: relative;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.hr-textsec::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    border-top: 1px solid #ccc;
+    transform: translateY(-50%);
+}
+
+.hr-textsec span {
+    position: relative;
+    background: #fff; /* same as page bg */
+    padding: 0 10px;
+    font-size: 13px;
+    color: #666;
+}
+
+    </style>
+</head>
+
+<body>
+    <div class="hr-wrapper">
+        <div class="hr-text">
+            <span>section title</span>
+        </div>
+    </div>
+
+    <div class="hr-textsec">
+        <span>section title</span>
+    </div>
+
+</body>
+
+</html>
+
